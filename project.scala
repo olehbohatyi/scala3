@@ -1,1 +1,1 @@
-//> using scala "3.10.0"
+//> using scala "3.10.1"

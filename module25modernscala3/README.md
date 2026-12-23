@@ -22,7 +22,7 @@ scala-cli run . --main-class module25modernscala3.newGivenSyntax
 ## Not covered here (preview or experimental in 3.10)
 
 - `-preview`: `@unroll` default arguments (SIP-61), relaxed lambda syntax `xs.map: x => x + 1` (SIP-75), referenceable package objects (SIP-68)
-- experimental: capture checking, inline and specialized traits, spec strings
+- experimental: capture checking, inline and specialized traits, spec strings, method block end markers (SIP-77, since 3.10.1)
 
 ## Quick Reference
 

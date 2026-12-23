@@ -23,8 +23,8 @@ scala-cli run module23toolingandinterop/
 ## Quick Reference
 
 ```scala
-//> using scala 3.10.0
-//> using dep com.lihaoyi::os-lib:0.11.8
+//> using scala 3.10.1
+//> using dep com.lihaoyi::os-lib:0.11.10
 
 import scala.jdk.CollectionConverters.*
 

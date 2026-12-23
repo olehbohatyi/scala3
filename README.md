@@ -20,7 +20,7 @@ Compact, runnable Scala 3 notes for interview prep, knowledge refresh, mentoring
 
 ## Quick Start
 
-Every `.scala` file runs on its own. Add `project.scala` to pin the course Scala version (3.10.0); without it Scala CLI uses its own default version.
+Every `.scala` file runs on its own. Add `project.scala` to pin the course Scala version (3.10.1); without it Scala CLI uses its own default version.
 
 ```bash
 # one file

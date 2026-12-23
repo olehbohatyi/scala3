@@ -1,5 +1,5 @@
-//> using scala 3.10.0
-//> using dep com.lihaoyi::os-lib:0.11.8
+//> using scala 3.10.1
+//> using dep com.lihaoyi::os-lib:0.11.10
 
 // Using directives must come before any Scala code, including the package clause;
 // Scala CLI ignores directives placed after it.
